@@ -1,0 +1,4002 @@
+[
+  {
+    "userId": "kc59f5bgeljounj6yj5dme",
+    "heartRate": {
+      "value": 67.3,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.6,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T04:11:07.733Z",
+    "_id": "8nr403zi9carm2cv42oarp",
+    "createdAt": "2026-06-18T08:16:07.733Z",
+    "updatedAt": "2026-06-18T08:16:07.733Z"
+  },
+  {
+    "userId": "kc59f5bgeljounj6yj5dme",
+    "heartRate": {
+      "value": 64.7,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.2,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T04:16:07.733Z",
+    "_id": "5awufmtr36q6m2y67wej8v",
+    "createdAt": "2026-06-18T08:16:07.733Z",
+    "updatedAt": "2026-06-18T08:16:07.733Z"
+  },
+  {
+    "userId": "kc59f5bgeljounj6yj5dme",
+    "heartRate": {
+      "value": 69.9,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.2,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T04:21:07.733Z",
+    "_id": "zkebl3vngybyiezvb0olm",
+    "createdAt": "2026-06-18T08:16:07.733Z",
+    "updatedAt": "2026-06-18T08:16:07.733Z"
+  },
+  {
+    "userId": "kc59f5bgeljounj6yj5dme",
+    "heartRate": {
+      "value": 65.8,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.2,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T04:26:07.733Z",
+    "_id": "8y9bklvc3249cqsnrjafak",
+    "createdAt": "2026-06-18T08:16:07.733Z",
+    "updatedAt": "2026-06-18T08:16:07.733Z"
+  },
+  {
+    "userId": "kc59f5bgeljounj6yj5dme",
+    "heartRate": {
+      "value": 68.6,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.4,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T04:31:07.733Z",
+    "_id": "g5sy1v7bsdp9y90yhjv65m",
+    "createdAt": "2026-06-18T08:16:07.733Z",
+    "updatedAt": "2026-06-18T08:16:07.733Z"
+  },
+  {
+    "userId": "kc59f5bgeljounj6yj5dme",
+    "heartRate": {
+      "value": 66.8,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.5,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T04:36:07.733Z",
+    "_id": "o72zlt1ipz9i5rpine0wm",
+    "createdAt": "2026-06-18T08:16:07.733Z",
+    "updatedAt": "2026-06-18T08:16:07.733Z"
+  },
+  {
+    "userId": "kc59f5bgeljounj6yj5dme",
+    "heartRate": {
+      "value": 69.9,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.3,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T04:41:07.733Z",
+    "_id": "n1w36qtrbis00gm3ny3cbju",
+    "createdAt": "2026-06-18T08:16:07.733Z",
+    "updatedAt": "2026-06-18T08:16:07.733Z"
+  },
+  {
+    "userId": "kc59f5bgeljounj6yj5dme",
+    "heartRate": {
+      "value": 69.9,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.5,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T04:46:07.733Z",
+    "_id": "7csqzc20mpmj3ipjiw3qb",
+    "createdAt": "2026-06-18T08:16:07.733Z",
+    "updatedAt": "2026-06-18T08:16:07.733Z"
+  },
+  {
+    "userId": "kc59f5bgeljounj6yj5dme",
+    "heartRate": {
+      "value": 67.1,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.5,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T04:51:07.733Z",
+    "_id": "1gdsijjf29lzkp34ayil7c",
+    "createdAt": "2026-06-18T08:16:07.733Z",
+    "updatedAt": "2026-06-18T08:16:07.733Z"
+  },
+  {
+    "userId": "kc59f5bgeljounj6yj5dme",
+    "heartRate": {
+      "value": 68.1,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.3,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T04:56:07.733Z",
+    "_id": "gl3v40aswwqc7yxw4klqwi",
+    "createdAt": "2026-06-18T08:16:07.733Z",
+    "updatedAt": "2026-06-18T08:16:07.733Z"
+  },
+  {
+    "userId": "kc59f5bgeljounj6yj5dme",
+    "heartRate": {
+      "value": 66.9,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.3,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T05:01:07.733Z",
+    "_id": "6jjrpwiwifdye15djxjzof",
+    "createdAt": "2026-06-18T08:16:07.733Z",
+    "updatedAt": "2026-06-18T08:16:07.733Z"
+  },
+  {
+    "userId": "kc59f5bgeljounj6yj5dme",
+    "heartRate": {
+      "value": 68.4,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.2,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T05:06:07.733Z",
+    "_id": "k4he2av2b4m90or92fa5oh",
+    "createdAt": "2026-06-18T08:16:07.733Z",
+    "updatedAt": "2026-06-18T08:16:07.733Z"
+  },
+  {
+    "userId": "kc59f5bgeljounj6yj5dme",
+    "heartRate": {
+      "value": 67.4,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.5,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T05:11:07.733Z",
+    "_id": "ebebpe4ioak3idhruc4w5e",
+    "createdAt": "2026-06-18T08:16:07.733Z",
+    "updatedAt": "2026-06-18T08:16:07.733Z"
+  },
+  {
+    "userId": "kc59f5bgeljounj6yj5dme",
+    "heartRate": {
+      "value": 66.3,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.3,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T05:16:07.733Z",
+    "_id": "wlunru97nh8ersbnysvrj",
+    "createdAt": "2026-06-18T08:16:07.733Z",
+    "updatedAt": "2026-06-18T08:16:07.733Z"
+  },
+  {
+    "userId": "kc59f5bgeljounj6yj5dme",
+    "heartRate": {
+      "value": 67.4,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.2,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T05:21:07.733Z",
+    "_id": "onxsey62c7nte2bjn7ma",
+    "createdAt": "2026-06-18T08:16:07.733Z",
+    "updatedAt": "2026-06-18T08:16:07.733Z"
+  },
+  {
+    "userId": "kc59f5bgeljounj6yj5dme",
+    "heartRate": {
+      "value": 68.3,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.2,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T05:26:07.733Z",
+    "_id": "2fpj0wo700thlwzrn2wpar",
+    "createdAt": "2026-06-18T08:16:07.733Z",
+    "updatedAt": "2026-06-18T08:16:07.733Z"
+  },
+  {
+    "userId": "kc59f5bgeljounj6yj5dme",
+    "heartRate": {
+      "value": 70.1,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.7,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T05:31:07.733Z",
+    "_id": "jnu38t7q1zjgng3xh2axwr",
+    "createdAt": "2026-06-18T08:16:07.733Z",
+    "updatedAt": "2026-06-18T08:16:07.733Z"
+  },
+  {
+    "userId": "kc59f5bgeljounj6yj5dme",
+    "heartRate": {
+      "value": 69.5,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.6,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T05:36:07.733Z",
+    "_id": "wtfzrlz4xqef0hqg1gnbz5",
+    "createdAt": "2026-06-18T08:16:07.733Z",
+    "updatedAt": "2026-06-18T08:16:07.733Z"
+  },
+  {
+    "userId": "kc59f5bgeljounj6yj5dme",
+    "heartRate": {
+      "value": 68,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.3,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T05:41:07.733Z",
+    "_id": "sbibax95o85j4wzjq1uny",
+    "createdAt": "2026-06-18T08:16:07.733Z",
+    "updatedAt": "2026-06-18T08:16:07.733Z"
+  },
+  {
+    "userId": "kc59f5bgeljounj6yj5dme",
+    "heartRate": {
+      "value": 66.8,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.2,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T05:46:07.733Z",
+    "_id": "c360fxoqthu0xcu8yy4oyjk",
+    "createdAt": "2026-06-18T08:16:07.733Z",
+    "updatedAt": "2026-06-18T08:16:07.733Z"
+  },
+  {
+    "userId": "kc59f5bgeljounj6yj5dme",
+    "heartRate": {
+      "value": 66.5,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.1,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T05:51:07.733Z",
+    "_id": "t74gzatvjzhin1d6mj0gh",
+    "createdAt": "2026-06-18T08:16:07.733Z",
+    "updatedAt": "2026-06-18T08:16:07.733Z"
+  },
+  {
+    "userId": "kc59f5bgeljounj6yj5dme",
+    "heartRate": {
+      "value": 66.3,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.1,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T05:56:07.733Z",
+    "_id": "e8rkai0omx6wirs5dbmtk",
+    "createdAt": "2026-06-18T08:16:07.733Z",
+    "updatedAt": "2026-06-18T08:16:07.733Z"
+  },
+  {
+    "userId": "kc59f5bgeljounj6yj5dme",
+    "heartRate": {
+      "value": 67.7,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.6,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T06:01:07.733Z",
+    "_id": "7nl8dmd61s611qjq98q8dv",
+    "createdAt": "2026-06-18T08:16:07.733Z",
+    "updatedAt": "2026-06-18T08:16:07.733Z"
+  },
+  {
+    "userId": "kc59f5bgeljounj6yj5dme",
+    "heartRate": {
+      "value": 67.5,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.4,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T06:06:07.733Z",
+    "_id": "2j80dbh9qar9zg4oh2bue8",
+    "createdAt": "2026-06-18T08:16:07.733Z",
+    "updatedAt": "2026-06-18T08:16:07.733Z"
+  },
+  {
+    "userId": "kc59f5bgeljounj6yj5dme",
+    "heartRate": {
+      "value": 64.6,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.4,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T06:11:07.733Z",
+    "_id": "8ti26o8np097gytm7ldqu",
+    "createdAt": "2026-06-18T08:16:07.733Z",
+    "updatedAt": "2026-06-18T08:16:07.733Z"
+  },
+  {
+    "userId": "kc59f5bgeljounj6yj5dme",
+    "heartRate": {
+      "value": 65.6,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.2,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T06:16:07.733Z",
+    "_id": "aygm911ua4q61mqdrhu68j",
+    "createdAt": "2026-06-18T08:16:07.733Z",
+    "updatedAt": "2026-06-18T08:16:07.733Z"
+  },
+  {
+    "userId": "kc59f5bgeljounj6yj5dme",
+    "heartRate": {
+      "value": 64.3,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.3,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T06:21:07.733Z",
+    "_id": "v3lcopqc4n4wiusnw835m",
+    "createdAt": "2026-06-18T08:16:07.733Z",
+    "updatedAt": "2026-06-18T08:16:07.733Z"
+  },
+  {
+    "userId": "kc59f5bgeljounj6yj5dme",
+    "heartRate": {
+      "value": 66.5,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.1,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T06:26:07.733Z",
+    "_id": "e17hsrpzcsnjci6gh93vk",
+    "createdAt": "2026-06-18T08:16:07.733Z",
+    "updatedAt": "2026-06-18T08:16:07.733Z"
+  },
+  {
+    "userId": "kc59f5bgeljounj6yj5dme",
+    "heartRate": {
+      "value": 67.4,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.4,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T06:31:07.733Z",
+    "_id": "v8gti8eb67s1no4oz76ddmh",
+    "createdAt": "2026-06-18T08:16:07.733Z",
+    "updatedAt": "2026-06-18T08:16:07.733Z"
+  },
+  {
+    "userId": "kc59f5bgeljounj6yj5dme",
+    "heartRate": {
+      "value": 66.4,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.4,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T06:36:07.733Z",
+    "_id": "1p7cfm7kmq6ahxevzxpd4g",
+    "createdAt": "2026-06-18T08:16:07.733Z",
+    "updatedAt": "2026-06-18T08:16:07.733Z"
+  },
+  {
+    "userId": "kc59f5bgeljounj6yj5dme",
+    "heartRate": {
+      "value": 64.4,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.5,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T06:41:07.733Z",
+    "_id": "e1rix3uzef8dqvf85cs37q",
+    "createdAt": "2026-06-18T08:16:07.733Z",
+    "updatedAt": "2026-06-18T08:16:07.733Z"
+  },
+  {
+    "userId": "kc59f5bgeljounj6yj5dme",
+    "heartRate": {
+      "value": 62.7,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T06:46:07.733Z",
+    "_id": "fc1bm4ka485qsmv69c40p",
+    "createdAt": "2026-06-18T08:16:07.733Z",
+    "updatedAt": "2026-06-18T08:16:07.733Z"
+  },
+  {
+    "userId": "kc59f5bgeljounj6yj5dme",
+    "heartRate": {
+      "value": 62.5,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.3,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T06:51:07.733Z",
+    "_id": "a1u0f2wz0zupep5auflt3",
+    "createdAt": "2026-06-18T08:16:07.733Z",
+    "updatedAt": "2026-06-18T08:16:07.733Z"
+  },
+  {
+    "userId": "kc59f5bgeljounj6yj5dme",
+    "heartRate": {
+      "value": 64.9,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T06:56:07.733Z",
+    "_id": "zrxjf0fmymo4wu1kctbr",
+    "createdAt": "2026-06-18T08:16:07.733Z",
+    "updatedAt": "2026-06-18T08:16:07.733Z"
+  },
+  {
+    "userId": "kc59f5bgeljounj6yj5dme",
+    "heartRate": {
+      "value": 67.2,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.2,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T07:01:07.733Z",
+    "_id": "c421wl7c7fwg56mg9tju",
+    "createdAt": "2026-06-18T08:16:07.733Z",
+    "updatedAt": "2026-06-18T08:16:07.733Z"
+  },
+  {
+    "userId": "kc59f5bgeljounj6yj5dme",
+    "heartRate": {
+      "value": 65.4,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.1,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T07:06:07.733Z",
+    "_id": "nsuub8d3x64zxtpgyx75t",
+    "createdAt": "2026-06-18T08:16:07.733Z",
+    "updatedAt": "2026-06-18T08:16:07.733Z"
+  },
+  {
+    "userId": "kc59f5bgeljounj6yj5dme",
+    "heartRate": {
+      "value": 62.2,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.3,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T07:11:07.733Z",
+    "_id": "0kyeqrellloffs35ghrbyr",
+    "createdAt": "2026-06-18T08:16:07.733Z",
+    "updatedAt": "2026-06-18T08:16:07.733Z"
+  },
+  {
+    "userId": "kc59f5bgeljounj6yj5dme",
+    "heartRate": {
+      "value": 64.6,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.4,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T07:16:07.733Z",
+    "_id": "u25fjc34b9zc4ad75wejd",
+    "createdAt": "2026-06-18T08:16:07.733Z",
+    "updatedAt": "2026-06-18T08:16:07.733Z"
+  },
+  {
+    "userId": "kc59f5bgeljounj6yj5dme",
+    "heartRate": {
+      "value": 66.4,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T07:21:07.733Z",
+    "_id": "8mlhf8zvnsfnd0jes67bv",
+    "createdAt": "2026-06-18T08:16:07.733Z",
+    "updatedAt": "2026-06-18T08:16:07.733Z"
+  },
+  {
+    "userId": "kc59f5bgeljounj6yj5dme",
+    "heartRate": {
+      "value": 65.1,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.3,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T07:26:07.733Z",
+    "_id": "ylmx7ngf74wtvtfd4jesm",
+    "createdAt": "2026-06-18T08:16:07.733Z",
+    "updatedAt": "2026-06-18T08:16:07.733Z"
+  },
+  {
+    "userId": "kc59f5bgeljounj6yj5dme",
+    "heartRate": {
+      "value": 63.3,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.1,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T07:31:07.733Z",
+    "_id": "08gmsk32u6hi27auapnq008",
+    "createdAt": "2026-06-18T08:16:07.733Z",
+    "updatedAt": "2026-06-18T08:16:07.733Z"
+  },
+  {
+    "userId": "kc59f5bgeljounj6yj5dme",
+    "heartRate": {
+      "value": 65.3,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.5,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T07:36:07.733Z",
+    "_id": "7d1uh89aqtc55091ypggyx",
+    "createdAt": "2026-06-18T08:16:07.733Z",
+    "updatedAt": "2026-06-18T08:16:07.733Z"
+  },
+  {
+    "userId": "kc59f5bgeljounj6yj5dme",
+    "heartRate": {
+      "value": 63.5,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.2,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T07:41:07.733Z",
+    "_id": "prrav0qt68pxndlswf43",
+    "createdAt": "2026-06-18T08:16:07.733Z",
+    "updatedAt": "2026-06-18T08:16:07.733Z"
+  },
+  {
+    "userId": "kc59f5bgeljounj6yj5dme",
+    "heartRate": {
+      "value": 65.3,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.1,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T07:46:07.733Z",
+    "_id": "hiqp79adx2ewh9zeg9qt5",
+    "createdAt": "2026-06-18T08:16:07.733Z",
+    "updatedAt": "2026-06-18T08:16:07.733Z"
+  },
+  {
+    "userId": "kc59f5bgeljounj6yj5dme",
+    "heartRate": {
+      "value": 65.6,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.5,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T07:51:07.733Z",
+    "_id": "nhw47ccyowbbsigg0t3qml",
+    "createdAt": "2026-06-18T08:16:07.733Z",
+    "updatedAt": "2026-06-18T08:16:07.733Z"
+  },
+  {
+    "userId": "kc59f5bgeljounj6yj5dme",
+    "heartRate": {
+      "value": 64.2,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.1,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T07:56:07.733Z",
+    "_id": "dhegnqdolrfro3rlahi49a",
+    "createdAt": "2026-06-18T08:16:07.733Z",
+    "updatedAt": "2026-06-18T08:16:07.733Z"
+  },
+  {
+    "userId": "kc59f5bgeljounj6yj5dme",
+    "heartRate": {
+      "value": 68.4,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.6,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T08:01:07.733Z",
+    "_id": "7kuys82mwb745y3rmci91f",
+    "createdAt": "2026-06-18T08:16:07.734Z",
+    "updatedAt": "2026-06-18T08:16:07.734Z"
+  },
+  {
+    "userId": "kc59f5bgeljounj6yj5dme",
+    "heartRate": {
+      "value": 67.1,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.5,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T08:06:07.733Z",
+    "_id": "7qngqk7pvfgkntom37djyh",
+    "createdAt": "2026-06-18T08:16:07.734Z",
+    "updatedAt": "2026-06-18T08:16:07.734Z"
+  },
+  {
+    "userId": "kc59f5bgeljounj6yj5dme",
+    "heartRate": {
+      "value": 64.5,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.1,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T08:11:07.733Z",
+    "_id": "ox0otbrum251d1i355z03",
+    "createdAt": "2026-06-18T08:16:07.734Z",
+    "updatedAt": "2026-06-18T08:16:07.734Z"
+  },
+  {
+    "userId": "kc59f5bgeljounj6yj5dme",
+    "heartRate": {
+      "value": 65.6,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.6,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T08:16:07.733Z",
+    "_id": "geaufuh1144hgexlszhn7v",
+    "createdAt": "2026-06-18T08:16:07.734Z",
+    "updatedAt": "2026-06-18T08:16:07.734Z"
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 71,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.6,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T04:52:46.858Z",
+    "_id": "gyjhrd2u3dqpzsty1tnn2o",
+    "createdAt": "2026-06-18T08:57:46.858Z",
+    "updatedAt": "2026-06-18T08:57:46.858Z"
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 78,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.4,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T04:57:46.858Z",
+    "_id": "v3uhxob1hit14emc7vmt02",
+    "createdAt": "2026-06-18T08:57:46.858Z",
+    "updatedAt": "2026-06-18T08:57:46.858Z"
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 74.9,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.3,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T05:02:46.858Z",
+    "_id": "m6remlaxtkmgtjjiw5wk95",
+    "createdAt": "2026-06-18T08:57:46.858Z",
+    "updatedAt": "2026-06-18T08:57:46.858Z"
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 77.2,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.8,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T05:07:46.858Z",
+    "_id": "r5hlnnoosnqmakrvozo2p",
+    "createdAt": "2026-06-18T08:57:46.858Z",
+    "updatedAt": "2026-06-18T08:57:46.858Z"
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 73.9,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.6,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T05:12:46.858Z",
+    "_id": "jzl88feytf9ert0fckz6x",
+    "createdAt": "2026-06-18T08:57:46.858Z",
+    "updatedAt": "2026-06-18T08:57:46.858Z"
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 73.3,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.2,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T05:17:46.858Z",
+    "_id": "3b9sxjjvcee4rbqwnhx1hf",
+    "createdAt": "2026-06-18T08:57:46.858Z",
+    "updatedAt": "2026-06-18T08:57:46.858Z"
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 74.1,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.5,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T05:22:46.858Z",
+    "_id": "guqexiq7pu0cv39ouawpso",
+    "createdAt": "2026-06-18T08:57:46.858Z",
+    "updatedAt": "2026-06-18T08:57:46.858Z"
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 79.1,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.8,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T05:27:46.858Z",
+    "_id": "j58cu8750gb5rpmxg38gf5",
+    "createdAt": "2026-06-18T08:57:46.858Z",
+    "updatedAt": "2026-06-18T08:57:46.858Z"
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 76.9,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.4,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T05:32:46.858Z",
+    "_id": "4ui56hd86qb8upfwk7ul3q",
+    "createdAt": "2026-06-18T08:57:46.858Z",
+    "updatedAt": "2026-06-18T08:57:46.858Z"
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 71.5,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.4,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T05:37:46.858Z",
+    "_id": "70wppwcht2868i6zrm424u",
+    "createdAt": "2026-06-18T08:57:46.858Z",
+    "updatedAt": "2026-06-18T08:57:46.858Z"
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 72.2,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.8,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T05:42:46.858Z",
+    "_id": "atc4kgg77f4r63fu3s0h",
+    "createdAt": "2026-06-18T08:57:46.858Z",
+    "updatedAt": "2026-06-18T08:57:46.858Z"
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 76.7,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.5,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T05:47:46.858Z",
+    "_id": "03v1yfdlevru32dbhvrv0p4",
+    "createdAt": "2026-06-18T08:57:46.858Z",
+    "updatedAt": "2026-06-18T08:57:46.858Z"
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 79.6,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.6,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T05:52:46.858Z",
+    "_id": "92gk28ztnwvgkj6zt8q66",
+    "createdAt": "2026-06-18T08:57:46.858Z",
+    "updatedAt": "2026-06-18T08:57:46.858Z"
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 77.9,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.8,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T05:57:46.858Z",
+    "_id": "733swg0f0wrpoj0lihnqb",
+    "createdAt": "2026-06-18T08:57:46.858Z",
+    "updatedAt": "2026-06-18T08:57:46.858Z"
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 80.2,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.9,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T06:02:46.858Z",
+    "_id": "y78gfaanm0ju9em4op5s9n",
+    "createdAt": "2026-06-18T08:57:46.858Z",
+    "updatedAt": "2026-06-18T08:57:46.858Z"
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 79.5,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.4,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T06:07:46.858Z",
+    "_id": "68ja7sturcel6f9cbwkmkm",
+    "createdAt": "2026-06-18T08:57:46.858Z",
+    "updatedAt": "2026-06-18T08:57:46.858Z"
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 76.6,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.9,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T06:12:46.858Z",
+    "_id": "p2p1paplvfmzjqqszrujl",
+    "createdAt": "2026-06-18T08:57:46.858Z",
+    "updatedAt": "2026-06-18T08:57:46.858Z"
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 75.6,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.5,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T06:17:46.858Z",
+    "_id": "9aoyu9tl4pvas10dpull8i",
+    "createdAt": "2026-06-18T08:57:46.858Z",
+    "updatedAt": "2026-06-18T08:57:46.858Z"
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 80.8,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.8,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T06:22:46.858Z",
+    "_id": "vgwokf30yzrtrjajmettk",
+    "createdAt": "2026-06-18T08:57:46.858Z",
+    "updatedAt": "2026-06-18T08:57:46.858Z"
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 79.7,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.5,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T06:27:46.858Z",
+    "_id": "gkhrt1n6yiozjbgvxvagro",
+    "createdAt": "2026-06-18T08:57:46.858Z",
+    "updatedAt": "2026-06-18T08:57:46.858Z"
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 75.7,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.6,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T06:32:46.858Z",
+    "_id": "y10fbu4lprr3x05bs8z96",
+    "createdAt": "2026-06-18T08:57:46.858Z",
+    "updatedAt": "2026-06-18T08:57:46.858Z"
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 81.3,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.4,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T06:37:46.858Z",
+    "_id": "p3kvno6n59c14jicptdi",
+    "createdAt": "2026-06-18T08:57:46.859Z",
+    "updatedAt": "2026-06-18T08:57:46.859Z"
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 80.4,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.5,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T06:42:46.858Z",
+    "_id": "5yd0p64n4xod4bqu8ai314",
+    "createdAt": "2026-06-18T08:57:46.859Z",
+    "updatedAt": "2026-06-18T08:57:46.859Z"
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 74.4,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.8,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T06:47:46.858Z",
+    "_id": "hujimocf5fr4zq13tx9sds",
+    "createdAt": "2026-06-18T08:57:46.859Z",
+    "updatedAt": "2026-06-18T08:57:46.859Z"
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 78.6,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 99,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T06:52:46.858Z",
+    "_id": "rmqv62blcelmqekc8v3f1",
+    "createdAt": "2026-06-18T08:57:46.859Z",
+    "updatedAt": "2026-06-18T08:57:46.859Z"
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 79.8,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.9,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T06:57:46.858Z",
+    "_id": "j8yaozd3gyg66epi3vfjg8",
+    "createdAt": "2026-06-18T08:57:46.859Z",
+    "updatedAt": "2026-06-18T08:57:46.859Z"
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 77.7,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.5,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T07:02:46.858Z",
+    "_id": "pbjynvdou0f0awwod0trsvt",
+    "createdAt": "2026-06-18T08:57:46.859Z",
+    "updatedAt": "2026-06-18T08:57:46.859Z"
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 77.5,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.7,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T07:07:46.858Z",
+    "_id": "ou006v3zlgjselx9tr4ka9",
+    "createdAt": "2026-06-18T08:57:46.859Z",
+    "updatedAt": "2026-06-18T08:57:46.859Z"
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 74.3,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.7,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T07:12:46.858Z",
+    "_id": "o9egn5n8kur368oohm6ku2",
+    "createdAt": "2026-06-18T08:57:46.859Z",
+    "updatedAt": "2026-06-18T08:57:46.859Z"
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 77.3,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.4,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T07:17:46.858Z",
+    "_id": "pnnw5l29bwwwqv1a6awkc",
+    "createdAt": "2026-06-18T08:57:46.859Z",
+    "updatedAt": "2026-06-18T08:57:46.859Z"
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 80.1,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.8,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T07:22:46.858Z",
+    "_id": "k3jtlkbkn6afdowjyqzc1b",
+    "createdAt": "2026-06-18T08:57:46.859Z",
+    "updatedAt": "2026-06-18T08:57:46.859Z"
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 75.4,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.6,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T07:27:46.858Z",
+    "_id": "wgf3bdci3novtjy66jwg1b",
+    "createdAt": "2026-06-18T08:57:46.859Z",
+    "updatedAt": "2026-06-18T08:57:46.859Z"
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 77.5,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.5,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T07:32:46.858Z",
+    "_id": "svwvmmln66mv3qnxx60pb",
+    "createdAt": "2026-06-18T08:57:46.859Z",
+    "updatedAt": "2026-06-18T08:57:46.859Z"
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 76.4,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.7,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T07:37:46.858Z",
+    "_id": "d3gmseri9g2lvoeudlwbt",
+    "createdAt": "2026-06-18T08:57:46.859Z",
+    "updatedAt": "2026-06-18T08:57:46.859Z"
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 77.6,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.5,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T07:42:46.858Z",
+    "_id": "heqby9wq4bja46zzmuaqee",
+    "createdAt": "2026-06-18T08:57:46.859Z",
+    "updatedAt": "2026-06-18T08:57:46.859Z"
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 76.7,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.6,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T07:47:46.858Z",
+    "_id": "1nmkegzt1z5wopnk9749o",
+    "createdAt": "2026-06-18T08:57:46.859Z",
+    "updatedAt": "2026-06-18T08:57:46.859Z"
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 75.3,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.4,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T07:52:46.858Z",
+    "_id": "1aqgwb6quzyop2cu0kxs7",
+    "createdAt": "2026-06-18T08:57:46.859Z",
+    "updatedAt": "2026-06-18T08:57:46.859Z"
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 73.3,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.9,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T07:57:46.858Z",
+    "_id": "ktha6byu02m16mvynfmhbt",
+    "createdAt": "2026-06-18T08:57:46.859Z",
+    "updatedAt": "2026-06-18T08:57:46.859Z"
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 78.8,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.4,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T08:02:46.858Z",
+    "_id": "h56xqwopgegibyz385gp8n",
+    "createdAt": "2026-06-18T08:57:46.859Z",
+    "updatedAt": "2026-06-18T08:57:46.859Z"
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 80,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.9,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T08:07:46.858Z",
+    "_id": "46ykqbch95rw2s40g821x",
+    "createdAt": "2026-06-18T08:57:46.859Z",
+    "updatedAt": "2026-06-18T08:57:46.859Z"
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 71.3,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.8,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T08:12:46.858Z",
+    "_id": "sgy91h5v9ank6sbah5dted",
+    "createdAt": "2026-06-18T08:57:46.859Z",
+    "updatedAt": "2026-06-18T08:57:46.859Z"
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 71.5,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.5,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T08:17:46.858Z",
+    "_id": "0r8po5f968p2mrrukhyvxt",
+    "createdAt": "2026-06-18T08:57:46.859Z",
+    "updatedAt": "2026-06-18T08:57:46.859Z"
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 77.1,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.5,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T08:22:46.858Z",
+    "_id": "6lg4q98918ai702s6vev3d",
+    "createdAt": "2026-06-18T08:57:46.859Z",
+    "updatedAt": "2026-06-18T08:57:46.859Z"
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 73.6,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.8,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T08:27:46.858Z",
+    "_id": "su7s2es5eycw2mvp0x2jh",
+    "createdAt": "2026-06-18T08:57:46.859Z",
+    "updatedAt": "2026-06-18T08:57:46.859Z"
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 78.1,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.4,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T08:32:46.858Z",
+    "_id": "ra7zxbme7cutslm63y4rk",
+    "createdAt": "2026-06-18T08:57:46.859Z",
+    "updatedAt": "2026-06-18T08:57:46.859Z"
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 75.7,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.5,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T08:37:46.858Z",
+    "_id": "yzpvjjziflluwxd6v4gaka",
+    "createdAt": "2026-06-18T08:57:46.859Z",
+    "updatedAt": "2026-06-18T08:57:46.859Z"
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 76.1,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.3,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T08:42:46.858Z",
+    "_id": "5gywx5o4hpxj8blogelmai",
+    "createdAt": "2026-06-18T08:57:46.859Z",
+    "updatedAt": "2026-06-18T08:57:46.859Z"
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 71.1,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.7,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T08:47:46.858Z",
+    "_id": "3fj3b61venw0p47124xx23",
+    "createdAt": "2026-06-18T08:57:46.859Z",
+    "updatedAt": "2026-06-18T08:57:46.859Z"
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 72,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.7,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T08:52:46.858Z",
+    "_id": "w0i9nhbcmbo0hvy4ih91n7",
+    "createdAt": "2026-06-18T08:57:46.859Z",
+    "updatedAt": "2026-06-18T08:57:46.859Z"
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 73.1,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.5,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "timestamp": "2026-06-18T08:57:46.858Z",
+    "_id": "54f1iso6619ro0ch18a9sh",
+    "createdAt": "2026-06-18T08:57:46.859Z",
+    "updatedAt": "2026-06-18T08:57:46.859Z"
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 70.09434996850392,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.4,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "1irwpnq8uqti85uq6ophemn",
+    "createdAt": "2026-06-18T08:58:14.289Z",
+    "updatedAt": "2026-06-18T08:58:14.289Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.002933284267783165,
+      "threshold": 0.0040173103704179355
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 68.72961019455833,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.1,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "72hru34mo49k9d4o0q9iw",
+    "createdAt": "2026-06-18T08:58:44.270Z",
+    "updatedAt": "2026-06-18T08:58:44.270Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.0033843719866126776,
+      "threshold": 0.0040173103704179355
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 74.06458127600642,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.3,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "w725bbbixifkkv1l31vrl",
+    "createdAt": "2026-06-18T08:59:14.271Z",
+    "updatedAt": "2026-06-18T08:59:14.271Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.002568778581917286,
+      "threshold": 0.0040173103704179355
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 68.07642980232477,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.2,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "3no5p4y9ksoib5y92cgkie",
+    "createdAt": "2026-06-18T08:59:44.275Z",
+    "updatedAt": "2026-06-18T08:59:44.275Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.003392827929928899,
+      "threshold": 0.0040173103704179355
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 68.59327177253125,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.6,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "ex85tqp5btsipsdbvcxo4d",
+    "createdAt": "2026-06-18T09:00:14.276Z",
+    "updatedAt": "2026-06-18T09:00:14.276Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.0030920288991183043,
+      "threshold": 0.0040173103704179355
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 70.74430153087133,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.4,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "5uip4cw0ff8oj7r85u28a",
+    "createdAt": "2026-06-18T09:00:44.271Z",
+    "updatedAt": "2026-06-18T09:00:44.271Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.0028444435447454453,
+      "threshold": 0.0040173103704179355
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 69.36748187293355,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.3,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "xp9x6umkdxs25y49qsokf",
+    "createdAt": "2026-06-18T09:01:14.266Z",
+    "updatedAt": "2026-06-18T09:01:14.266Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.00310493097640574,
+      "threshold": 0.0040173103704179355
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 68.36142436924024,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.7,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "e0pqnqh8dmmnqxmue5i3r",
+    "createdAt": "2026-06-18T09:01:44.269Z",
+    "updatedAt": "2026-06-18T09:01:44.269Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.0031231744214892387,
+      "threshold": 0.0040173103704179355
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 71.30919138883891,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.3,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "wan5rw65gnid7bqz9qx7b6",
+    "createdAt": "2026-06-18T09:02:14.268Z",
+    "updatedAt": "2026-06-18T09:02:14.268Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.002841117326170206,
+      "threshold": 0.0040173103704179355
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 73.7456846817052,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.6,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "vq4h6tv0qul72i48e3dih8",
+    "createdAt": "2026-06-18T09:02:44.258Z",
+    "updatedAt": "2026-06-18T09:02:44.258Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.0024271351285278797,
+      "threshold": 0.0040173103704179355
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 68.39306533076088,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.6,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "alni69fky9eank1lzas4so",
+    "createdAt": "2026-06-18T09:03:14.259Z",
+    "updatedAt": "2026-06-18T09:03:14.259Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.00312631344422698,
+      "threshold": 0.0040173103704179355
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 72.37640147160992,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.5,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "c2fopl717dwg3lrxw8y7hs",
+    "createdAt": "2026-06-18T09:03:44.277Z",
+    "updatedAt": "2026-06-18T09:03:44.277Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.0025979061610996723,
+      "threshold": 0.0040173103704179355
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 75.39372519852722,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.2,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "3lw71yhhuvvl6igasxopd",
+    "createdAt": "2026-06-18T09:04:14.277Z",
+    "updatedAt": "2026-06-18T09:04:14.277Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.00257514207623899,
+      "threshold": 0.0040173103704179355
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 75.56318901926271,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.2,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "xzugy426rtstgofo0dp92",
+    "createdAt": "2026-06-18T09:04:44.282Z",
+    "updatedAt": "2026-06-18T09:04:44.282Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.002566206967458129,
+      "threshold": 0.0040173103704179355
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 73.63290365220355,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.2,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "z6ukv5t8ahbvc6jxe24zf",
+    "createdAt": "2026-06-18T09:05:14.280Z",
+    "updatedAt": "2026-06-18T09:05:14.280Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.0026947823353111744,
+      "threshold": 0.0040173103704179355
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 68.81459494035605,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.3,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "hpahldakkrne5jev1ho7r",
+    "createdAt": "2026-06-18T09:05:44.264Z",
+    "updatedAt": "2026-06-18T09:05:44.264Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.003190921386703849,
+      "threshold": 0.0040173103704179355
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 73.5540091134365,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.6,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "2fiaspuwujfpy3egwoinhe",
+    "createdAt": "2026-06-18T09:06:14.266Z",
+    "updatedAt": "2026-06-18T09:06:14.266Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.0024443729780614376,
+      "threshold": 0.0040173103704179355
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 69.29592561981211,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.4,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "yz9k5my2roibt2xecatxql",
+    "createdAt": "2026-06-18T09:06:44.273Z",
+    "updatedAt": "2026-06-18T09:06:44.273Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.003051532432436943,
+      "threshold": 0.0040173103704179355
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 75.09891536976055,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.3,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "4z2kggc35zwew3cu10gqv9",
+    "createdAt": "2026-06-18T09:07:14.276Z",
+    "updatedAt": "2026-06-18T09:07:14.276Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.002497447421774268,
+      "threshold": 0.0040173103704179355
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 73.43852319082518,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.5,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "93lxrk0ks4rpotzqk67bio",
+    "createdAt": "2026-06-18T09:07:44.281Z",
+    "updatedAt": "2026-06-18T09:07:44.281Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.002492173109203577,
+      "threshold": 0.0040173103704179355
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 73.7300674962548,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.6,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "xa7fdcbbvur3z7sg0l7n",
+    "createdAt": "2026-06-18T09:08:14.281Z",
+    "updatedAt": "2026-06-18T09:08:14.281Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.00242851790972054,
+      "threshold": 0.0040173103704179355
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 69.10471540407428,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.5,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "mfc1btwc80cu2pt077d82f",
+    "createdAt": "2026-06-18T09:08:44.269Z",
+    "updatedAt": "2026-06-18T09:08:44.269Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.0030353826005011797,
+      "threshold": 0.0040173103704179355
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 74.53459893069213,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.5,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "mhxxvtj46c8mar6xhys88q",
+    "createdAt": "2026-06-18T09:09:14.269Z",
+    "updatedAt": "2026-06-18T09:09:14.269Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.0024017079267650843,
+      "threshold": 0.0040173103704179355
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 68.62477309470115,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.5,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "nam38xjm10pu96rgtekqr9",
+    "createdAt": "2026-06-18T09:09:44.273Z",
+    "updatedAt": "2026-06-18T09:09:44.273Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.0031137538608163595,
+      "threshold": 0.0040173103704179355
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 75.7025647348537,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.1,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "h5upst0dr5m53ted1s32og",
+    "createdAt": "2026-06-18T09:10:14.270Z",
+    "updatedAt": "2026-06-18T09:10:14.270Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.0026726846117526293,
+      "threshold": 0.0040173103704179355
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 69.75535402149765,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.6,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "8aaw01xmp2qxaph6un8d89",
+    "createdAt": "2026-06-18T09:10:44.285Z",
+    "updatedAt": "2026-06-18T09:10:44.285Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.0006774791982024908,
+      "threshold": 0.0013387617091242365
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 71.3892058220602,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.6,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "l0nigyfuv7udvw9ujncz",
+    "createdAt": "2026-06-18T09:11:18.077Z",
+    "updatedAt": "2026-06-18T09:11:18.077Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.0007354498957283795,
+      "threshold": 0.0016124375251275907
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 70.14187626130777,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.7,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "6bu4cq48fvwohqhk0zhxa",
+    "createdAt": "2026-06-18T09:11:44.595Z",
+    "updatedAt": "2026-06-18T09:11:44.595Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.0008330493583343923,
+      "threshold": 0.0016124375251275907
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 73.01036371101647,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.3,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "6t3s90kjdvqsnl71mbo4e8",
+    "createdAt": "2026-06-18T09:12:14.271Z",
+    "updatedAt": "2026-06-18T09:12:14.271Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.0006735218339599669,
+      "threshold": 0.0016124375251275907
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 70.54150522329331,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.6,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "3vfbxax958q9efvtjwxxqq",
+    "createdAt": "2026-06-18T09:12:44.600Z",
+    "updatedAt": "2026-06-18T09:12:44.600Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.000600009982008487,
+      "threshold": 0.0013193766862167103
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 68.72307033587275,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.2,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "k2rc7eue4gpsu1t8qtlof",
+    "createdAt": "2026-06-18T09:13:14.301Z",
+    "updatedAt": "2026-06-18T09:13:14.301Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.0006921791937202215,
+      "threshold": 0.0013193766862167103
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 70.98672305180607,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.2,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "rjp5q3wi4mrb1uee5d459",
+    "createdAt": "2026-06-18T09:13:44.280Z",
+    "updatedAt": "2026-06-18T09:13:44.280Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.000584914640057832,
+      "threshold": 0.0013193766862167103
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 70.72869250833745,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.4,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "btzfl5x87fby69g5hm766m",
+    "createdAt": "2026-06-18T09:14:14.268Z",
+    "updatedAt": "2026-06-18T09:14:14.268Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.000555605161935091,
+      "threshold": 0.0013193766862167103
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 68.99533149971793,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.7,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "zx4ntclkrqiuvbjemzn3q",
+    "createdAt": "2026-06-18T09:14:44.263Z",
+    "updatedAt": "2026-06-18T09:14:44.263Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.000730186584405601,
+      "threshold": 0.0013193766862167103
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 73.51811845786159,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.3,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "11z2bbg8bqvhd0ygb98elre",
+    "createdAt": "2026-06-18T09:15:14.269Z",
+    "updatedAt": "2026-06-18T09:15:14.269Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.0005292189307510853,
+      "threshold": 0.0013193766862167103
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 75.78226340623274,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.4,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "lwh2jup3xqrdljkw29joud",
+    "createdAt": "2026-06-18T09:15:44.281Z",
+    "updatedAt": "2026-06-18T09:15:44.281Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.0005752185243181884,
+      "threshold": 0.0013193766862167103
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 74.3446885945089,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.6,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "wl52dfar24ctkhym3nf5",
+    "createdAt": "2026-06-18T09:16:14.269Z",
+    "updatedAt": "2026-06-18T09:16:14.269Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.0005582704325206578,
+      "threshold": 0.0013193766862167103
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 71.03802095960343,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.7,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "xzjwl34nsm9vw6a2e4bzl",
+    "createdAt": "2026-06-18T09:16:44.575Z",
+    "updatedAt": "2026-06-18T09:16:44.575Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.0006278128130361438,
+      "threshold": 0.0013193766862167103
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 69.57673122559952,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.5,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "muh4vt6ken3rpjsc3mmkr",
+    "createdAt": "2026-06-18T09:17:14.270Z",
+    "updatedAt": "2026-06-18T09:17:14.270Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.000617656740359962,
+      "threshold": 0.0013193766862167103
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 73.62850193918712,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.6,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "hm8tq9kzxhhuv3dywbw0ph",
+    "createdAt": "2026-06-18T09:17:16.567Z",
+    "updatedAt": "2026-06-18T09:17:16.568Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.0005487753078341484,
+      "threshold": 0.0013193766862167103
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 71.15856910921028,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.6,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "gd196kt6sx85rjo3aua0mf",
+    "createdAt": "2026-06-18T09:17:16.582Z",
+    "updatedAt": "2026-06-18T09:17:16.582Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.0005778057384304702,
+      "threshold": 0.0013193766862167103
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 73.56568043957378,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.4,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "sicq1zjjdruv6q52culbr",
+    "createdAt": "2026-06-18T09:17:42.616Z",
+    "updatedAt": "2026-06-18T09:17:42.616Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.0005172564415261149,
+      "threshold": 0.0013193766862167103
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 69.38186573229714,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.5,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "or6ev33vc4kz19v7hlixp9",
+    "createdAt": "2026-06-18T09:17:42.629Z",
+    "updatedAt": "2026-06-18T09:17:42.629Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.0006286559510044754,
+      "threshold": 0.0013193766862167103
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 73.62227342562193,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.3,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "ng6i8e183t32z07lsw6ap",
+    "createdAt": "2026-06-18T09:18:12.641Z",
+    "updatedAt": "2026-06-18T09:18:12.641Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.0005302471690811217,
+      "threshold": 0.0013193766862167103
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 69.23685224633323,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.5,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "01syy7tup76x43tclv8q67i",
+    "createdAt": "2026-06-18T09:18:42.958Z",
+    "updatedAt": "2026-06-18T09:18:42.958Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.0006372283678501844,
+      "threshold": 0.0013193766862167103
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 69.50478475283003,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.7,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "n6ijpyn4i3lsf5sas1mf2r",
+    "createdAt": "2026-06-18T09:19:12.641Z",
+    "updatedAt": "2026-06-18T09:19:12.641Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.0006985237123444676,
+      "threshold": 0.0013193766862167103
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 74.66911862659468,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.4,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "5mvh9abwi4krcxsu0gu3t",
+    "createdAt": "2026-06-18T09:19:42.642Z",
+    "updatedAt": "2026-06-18T09:19:42.642Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.0005364683456718922,
+      "threshold": 0.0013193766862167103
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 69.98193606250652,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.6,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "q3u71vsf2eb79dbxboz0lt",
+    "createdAt": "2026-06-18T09:20:12.642Z",
+    "updatedAt": "2026-06-18T09:20:12.642Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.0006253129686228931,
+      "threshold": 0.0013193766862167103
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 73.02755520490659,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.2,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "ebsg49phnst5i9h9ztbvwd",
+    "createdAt": "2026-06-18T09:20:42.650Z",
+    "updatedAt": "2026-06-18T09:20:42.650Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.0003866183978971094,
+      "threshold": 0.0010075805934843217
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 74.8493333822729,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.2,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "y8km3ia7vmiisle59kqvh",
+    "createdAt": "2026-06-18T09:21:12.637Z",
+    "updatedAt": "2026-06-18T09:21:12.637Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.00042172722169198096,
+      "threshold": 0.0010075805934843217
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 73.46242746467395,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.1,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "inraksdmfiazf9g651c8ip",
+    "createdAt": "2026-06-18T09:21:42.713Z",
+    "updatedAt": "2026-06-18T09:21:42.713Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.00039574765833094716,
+      "threshold": 0.0009641917262590812
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 72.7900196608339,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.4,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "kvizfsscry9spbk05xqnm",
+    "createdAt": "2026-06-18T09:22:12.952Z",
+    "updatedAt": "2026-06-18T09:22:12.952Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.0002734297595452517,
+      "threshold": 0.0009641917262590812
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 68.44093545695057,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.5,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "vlj6tvbgctq29xjf7htmdo",
+    "createdAt": "2026-06-18T09:22:42.636Z",
+    "updatedAt": "2026-06-18T09:22:42.636Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.00045788948773406446,
+      "threshold": 0.0009641917262590812
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 71.27798327979606,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.4,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "khhmbqzbg4ekld6rh7ix0n",
+    "createdAt": "2026-06-18T09:23:12.644Z",
+    "updatedAt": "2026-06-18T09:23:12.644Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.00030402716947719455,
+      "threshold": 0.0009641917262590812
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 69.87612080511748,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.3,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "2fgdbwov5zfvpavekm3lqd",
+    "createdAt": "2026-06-18T09:23:42.639Z",
+    "updatedAt": "2026-06-18T09:23:42.639Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.0003829337365459651,
+      "threshold": 0.0009641917262590812
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 72.55862578861507,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.6,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "sr2n3lj7j5eut56mmcisws",
+    "createdAt": "2026-06-18T09:24:12.649Z",
+    "updatedAt": "2026-06-18T09:24:12.649Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.00028539542108774185,
+      "threshold": 0.0009641917262590812
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 73.67104972193728,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.6,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "9rf03se4mqay2x7i5mzgic",
+    "createdAt": "2026-06-18T09:24:42.640Z",
+    "updatedAt": "2026-06-18T09:24:42.640Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.0002786929253488779,
+      "threshold": 0.0009641917262590812
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 75.47587618247368,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.5,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "qdtiyegy6cfbi30u8arg",
+    "createdAt": "2026-06-18T09:25:12.639Z",
+    "updatedAt": "2026-06-18T09:25:12.639Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.00029842869844287634,
+      "threshold": 0.0009641917262590812
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 75.38124488057626,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.5,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "d5we583m9gqtdjpnwwr7",
+    "createdAt": "2026-06-18T09:25:42.646Z",
+    "updatedAt": "2026-06-18T09:25:42.646Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.00029548988095484674,
+      "threshold": 0.0009641917262590812
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 75.08015960421496,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.6,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "72lpdextneqtiusuq9ou3",
+    "createdAt": "2026-06-18T09:26:12.636Z",
+    "updatedAt": "2026-06-18T09:26:12.636Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.00029770907713100314,
+      "threshold": 0.0009641917262590812
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 72.21284522661956,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.4,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "dfqy937bfyl895l62u5v3o",
+    "createdAt": "2026-06-18T09:26:42.636Z",
+    "updatedAt": "2026-06-18T09:26:42.636Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.00028093295986764133,
+      "threshold": 0.0009641917262590812
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 75.36663203884217,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.1,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "474naqhioj8st2r3aiptsl",
+    "createdAt": "2026-06-18T09:27:12.639Z",
+    "updatedAt": "2026-06-18T09:27:12.639Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.00043459871085360646,
+      "threshold": 0.0009641917262590812
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 73.20599409785655,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.4,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "mjb280hxugi4nqqre3f6",
+    "createdAt": "2026-06-18T09:27:42.636Z",
+    "updatedAt": "2026-06-18T09:27:42.636Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.00027121981838718057,
+      "threshold": 0.0009641917262590812
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 73.19164516975259,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.5,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "kjmf8lw5j9ksnsooam1ss",
+    "createdAt": "2026-06-18T09:28:12.633Z",
+    "updatedAt": "2026-06-18T09:28:12.633Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.00026620732387527823,
+      "threshold": 0.0009641917262590812
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 74.92842865506735,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.3,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "2ylkcctdby74e92lerwrbl",
+    "createdAt": "2026-06-18T09:28:42.664Z",
+    "updatedAt": "2026-06-18T09:28:42.664Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.0003158808103762567,
+      "threshold": 0.0009641917262590812
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 69.43930544056337,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.4,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "i3ffrxlk6scnj4v5fazas8",
+    "createdAt": "2026-06-18T09:29:12.636Z",
+    "updatedAt": "2026-06-18T09:29:12.636Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.00038891832809895277,
+      "threshold": 0.0009641917262590812
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 75.07280328003704,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.2,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "apbjr2jzp9cv5gfszh6k",
+    "createdAt": "2026-06-18T09:29:42.636Z",
+    "updatedAt": "2026-06-18T09:29:42.636Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.00036332375020720065,
+      "threshold": 0.0009641917262590812
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 69.2970790321223,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.4,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "yk00xgqdi7zs3p4x58m6",
+    "createdAt": "2026-06-18T09:30:12.653Z",
+    "updatedAt": "2026-06-18T09:30:12.653Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.0003449155483394861,
+      "threshold": 0.0009298830876585026
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 75.4075252939381,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.3,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "rccfawp333019ddcuvu2gk",
+    "createdAt": "2026-06-18T09:30:42.637Z",
+    "updatedAt": "2026-06-18T09:30:42.637Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.0003233131137676537,
+      "threshold": 0.0009298830876585026
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 75.42847079029289,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.5,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "s1ge9tb1w5rbpa8txsy3vr",
+    "createdAt": "2026-06-18T09:31:12.641Z",
+    "updatedAt": "2026-06-18T09:31:12.641Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.0002959461126010865,
+      "threshold": 0.0009298830876585026
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 68.40327605870837,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.4,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "cq7a7ls5c26vj0ind7yiun",
+    "createdAt": "2026-06-18T09:31:42.950Z",
+    "updatedAt": "2026-06-18T09:31:42.950Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.00039874957292340696,
+      "threshold": 0.0009298830876585026
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 73.48678882842822,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.5,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "gtje0fcxhqdje9k4jy9pqm",
+    "createdAt": "2026-06-18T09:32:12.637Z",
+    "updatedAt": "2026-06-18T09:32:12.637Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.0002513977524358779,
+      "threshold": 0.0009298830876585026
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 69.66936772167674,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.1,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "adi8nuzln6afx3dy9z2yx5",
+    "createdAt": "2026-06-18T09:32:42.630Z",
+    "updatedAt": "2026-06-18T09:32:42.630Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.00042465262231417,
+      "threshold": 0.0009298830876585026
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 73.63355784382111,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.4,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "crsv6i0ynnuvoaz22l8de",
+    "createdAt": "2026-06-18T09:33:12.636Z",
+    "updatedAt": "2026-06-18T09:33:12.636Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.00025499475304968655,
+      "threshold": 0.0009298830876585026
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 73.15893756964563,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.6,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "mgyv2mnhcqchvuarpnxq4t",
+    "createdAt": "2026-06-18T09:33:42.638Z",
+    "updatedAt": "2026-06-18T09:33:42.638Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.00026633465313352644,
+      "threshold": 0.0009298830876585026
+    }
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "heartRate": {
+      "value": 68.03579605282175,
+      "unit": "BPM",
+      "status": "normal",
+      "sensor": "MAX30102"
+    },
+    "temperature": {
+      "value": 98.5,
+      "unit": "°F",
+      "status": "normal",
+      "sensor": "DS18B20"
+    },
+    "deviceId": "esp32-simulated",
+    "deviceConnected": true,
+    "_id": "u90jpemwwc4j2r26daleo",
+    "createdAt": "2026-06-18T09:34:12.649Z",
+    "updatedAt": "2026-06-18T09:34:12.649Z",
+    "deepLearningAnomaly": {
+      "isAnomaly": false,
+      "mse": 0.00043066704529337585,
+      "threshold": 0.0009298830876585026
+    }
+  }
+]

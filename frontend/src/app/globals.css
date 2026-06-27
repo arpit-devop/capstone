@@ -1,0 +1,312 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #ffffff;
+  --color-foreground: #0f172a;
+  --color-primary: #0d9488;
+  --color-primary-light: #14b8a6;
+  --color-primary-dark: #0f766e;
+  --color-accent: #06b6d4;
+  --color-accent-light: #22d3ee;
+  --color-warning: #f59e0b;
+  --color-critical: #ef4444;
+  --color-normal: #22c55e;
+  --color-card: #f8fafc;
+  --color-card-border: #e2e8f0;
+  --color-text-muted: #64748b;
+  --color-surface: #f1f5f9;
+  --font-sans: "Inter", system-ui, sans-serif;
+}
+
+/* ─── Dark mode overrides ─── */
+[data-theme="dark"] {
+  --color-background: #030712;
+  --color-foreground: #f1f5f9;
+  --color-primary: #14b8a6;
+  --color-primary-light: #2dd4bf;
+  --color-primary-dark: #0d9488;
+  --color-card: #0a101e;
+  --color-card-border: #1e293b;
+  --color-text-muted: #94a3b8;
+  --color-surface: #111827;
+}
+
+* { scroll-behavior: smooth; }
+
+/* Smooth theme transition on all elements */
+*,
+*::before,
+*::after {
+  transition-property: background-color, border-color, color, box-shadow, opacity;
+  transition-duration: 0.3s;
+  transition-timing-function: ease;
+}
+
+/* Don't break CSS/framer animations */
+[class*="animate-"],
+.status-pulse,
+.sos-breathing,
+.skeleton,
+svg {
+  transition: none !important;
+}
+
+body {
+  background: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans);
+}
+
+/* ─── Glassmorphism ─── */
+.glass {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(226, 232, 240, 0.5);
+}
+
+[data-theme="dark"] .glass {
+  background: rgba(3, 7, 18, 0.8);
+  border-bottom: 1px solid rgba(30, 41, 59, 0.5);
+}
+
+/* ─── Auth pages background ─── */
+.gradient-hero {
+  background: linear-gradient(135deg, #f0fdfa 0%, #ecfeff 50%, #f0f9ff 100%);
+}
+
+[data-theme="dark"] .gradient-hero {
+  background: linear-gradient(135deg, #030712 0%, #0a101e 50%, #030712 100%);
+}
+
+/* ─── Gradient text ─── */
+.gradient-text {
+  background: linear-gradient(135deg, #14b8a6, #06b6d4);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* ─── Glow utilities ─── */
+.glow-teal {
+  box-shadow: 0 0 60px rgba(20, 184, 166, 0.12), 0 0 120px rgba(20, 184, 166, 0.04);
+}
+
+[data-theme="dark"] .glow-teal {
+  box-shadow: 0 0 80px rgba(20, 184, 166, 0.2), 0 0 160px rgba(20, 184, 166, 0.08);
+}
+
+.glow-cyan {
+  box-shadow: 0 0 60px rgba(6, 182, 212, 0.12), 0 0 120px rgba(6, 182, 212, 0.04);
+}
+
+[data-theme="dark"] .glow-cyan {
+  box-shadow: 0 0 80px rgba(6, 182, 212, 0.2), 0 0 160px rgba(6, 182, 212, 0.08);
+}
+
+/* ─── Float animation ─── */
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-20px); }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+/* ─── Pulse glow ─── */
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 40px rgba(20, 184, 166, 0.2), 0 0 80px rgba(20, 184, 166, 0.05); }
+  50% { box-shadow: 0 0 60px rgba(20, 184, 166, 0.4), 0 0 120px rgba(20, 184, 166, 0.15); }
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 3s ease-in-out infinite;
+}
+
+/* ─── Orbit animation ─── */
+@keyframes orbit {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* ─── ECG heartbeat line ─── */
+@keyframes ecg-draw {
+  to { stroke-dashoffset: 0; }
+}
+
+/* ─── SOS ─── */
+.gradient-sos {
+  background: linear-gradient(135deg, #ef4444 0%, #f87171 100%);
+}
+
+@keyframes sos-pulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.5); }
+  50% { box-shadow: 0 0 0 20px rgba(239, 68, 68, 0); }
+}
+
+.sos-breathing {
+  animation: sos-pulse 2s ease-in-out infinite;
+}
+
+/* ─── Status dot pulse ─── */
+@keyframes status-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+.status-pulse {
+  animation: status-pulse 1.5s ease-in-out infinite;
+}
+
+/* ─── Skeleton loader ─── */
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.skeleton {
+  background: linear-gradient(90deg, #f1f5f9 25%, #e2e8f0 50%, #f1f5f9 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+[data-theme="dark"] .skeleton {
+  background: linear-gradient(90deg, #111827 25%, #1e293b 50%, #111827 75%);
+  background-size: 200% 100%;
+}
+
+/* ─── Spin for glow borders ─── */
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* ─── Light-only decorative gradients ─── */
+.light-gradient { opacity: 1; }
+[data-theme="dark"] .light-gradient { opacity: 0; }
+
+/* ─── Feature card hover ─── */
+.feature-hover {
+  transition: all 0.25s ease;
+}
+
+.feature-hover:hover {
+  background-color: #ffffff;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+  transform: translateY(-2px);
+}
+
+[data-theme="dark"] .feature-hover:hover {
+  background-color: #0f1729;
+  box-shadow: 0 8px 30px rgba(20, 184, 166, 0.06);
+}
+
+/* ─── How it works dark fade ─── */
+[data-theme="dark"] .hiw-fade {
+  background: linear-gradient(to top, rgba(3,7,18,1) 0%, rgba(3,7,18,0) 100%) !important;
+}
+
+/* ─── Hero mesh gradient ─── */
+.hero-mesh {
+  background:
+    radial-gradient(ellipse at 70% 30%, rgba(20, 184, 166, 0.06) 0%, transparent 50%),
+    radial-gradient(ellipse at 30% 70%, rgba(6, 182, 212, 0.04) 0%, transparent 50%);
+}
+
+[data-theme="dark"] .hero-mesh {
+  background:
+    radial-gradient(ellipse at 70% 30%, rgba(20, 184, 166, 0.1) 0%, transparent 50%),
+    radial-gradient(ellipse at 30% 70%, rgba(6, 182, 212, 0.07) 0%, transparent 50%);
+}
+
+/* ─── Section mesh gradient ─── */
+.section-mesh {
+  background:
+    radial-gradient(ellipse at 20% 50%, rgba(20, 184, 166, 0.04) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 20%, rgba(6, 182, 212, 0.03) 0%, transparent 50%);
+}
+
+[data-theme="dark"] .section-mesh {
+  background:
+    radial-gradient(ellipse at 20% 50%, rgba(20, 184, 166, 0.08) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 20%, rgba(6, 182, 212, 0.06) 0%, transparent 50%);
+}
+
+/* ─── Device screen glow ─── */
+.device-screen-glow {
+  box-shadow:
+    0 0 30px rgba(20, 184, 166, 0.15),
+    0 0 60px rgba(20, 184, 166, 0.05),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+[data-theme="dark"] .device-screen-glow {
+  box-shadow:
+    0 0 40px rgba(20, 184, 166, 0.25),
+    0 0 80px rgba(20, 184, 166, 0.1),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+/* ─── Testimonial card ─── */
+.testimonial-card {
+  background: var(--color-card);
+  border: 1px solid var(--color-card-border);
+}
+
+/* ─── Dashboard mockup frame ─── */
+.dashboard-frame {
+  background: var(--color-card);
+  border: 1px solid var(--color-card-border);
+  box-shadow:
+    0 25px 50px -12px rgba(0, 0, 0, 0.1),
+    0 0 0 1px rgba(0, 0, 0, 0.02);
+}
+
+[data-theme="dark"] .dashboard-frame {
+  box-shadow:
+    0 25px 50px -12px rgba(0, 0, 0, 0.5),
+    0 0 60px rgba(20, 184, 166, 0.03),
+    0 0 0 1px rgba(255, 255, 255, 0.02);
+}
+
+/* ─── Scrollbar ─── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+
+[data-theme="dark"] ::-webkit-scrollbar-thumb { background: #1e293b; }
+[data-theme="dark"] ::-webkit-scrollbar-thumb:hover { background: #334155; }
+
+/* ─── Gradient primary button ─── */
+.gradient-primary {
+  background: linear-gradient(135deg, #0d9488 0%, #14b8a6 100%);
+}
+
+.gradient-primary:hover {
+  background: linear-gradient(135deg, #0f766e 0%, #0d9488 100%);
+}
+
+/* ─── Auth page hero panel ─── */
+.auth-hero-panel {
+  background: linear-gradient(145deg, #042f2e 0%, #0a3d3b 25%, #064e3b 50%, #0f2d3d 75%, #0c1e2b 100%);
+}
+
+[data-theme="dark"] .auth-hero-panel {
+  background: linear-gradient(145deg, #020a0a 0%, #041414 25%, #031a14 50%, #050e15 75%, #030712 100%);
+}
+
+.auth-mesh-gradient {
+  background:
+    radial-gradient(ellipse at 30% 20%, rgba(20, 184, 166, 0.12) 0%, transparent 50%),
+    radial-gradient(ellipse at 70% 80%, rgba(6, 182, 212, 0.08) 0%, transparent 50%),
+    radial-gradient(ellipse at 50% 50%, rgba(20, 184, 166, 0.05) 0%, transparent 70%);
+}
+
+[data-theme="dark"] .auth-mesh-gradient {
+  background:
+    radial-gradient(ellipse at 30% 20%, rgba(20, 184, 166, 0.15) 0%, transparent 50%),
+    radial-gradient(ellipse at 70% 80%, rgba(6, 182, 212, 0.1) 0%, transparent 50%),
+    radial-gradient(ellipse at 50% 50%, rgba(20, 184, 166, 0.07) 0%, transparent 70%);
+}

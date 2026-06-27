@@ -1,0 +1,135 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Description: Medipot IoT Pipeline — DynamoDB + Lambda for ESP32 vitals processing
+
+Parameters:
+  BackendWebhookUrl:
+    Type: String
+    Description: URL of Express.js backend webhook (e.g. http://your-server:5000/api/webhooks/vitals-alert)
+    Default: http://localhost:5000/api/webhooks/vitals-alert
+
+  WebhookApiKey:
+    Type: String
+    Description: API key for webhook authentication
+    NoEcho: true
+
+  VitalsTableName:
+    Type: String
+    Default: medipot-vitals
+    Description: DynamoDB table name for vitals data
+
+  VitalsTTLDays:
+    Type: Number
+    Default: 90
+    Description: Number of days to keep vitals data before auto-deletion
+
+Resources:
+  # ─────────────────────────────────────────────────
+  # DynamoDB Table — Stores all ESP32 vital readings
+  # ─────────────────────────────────────────────────
+  VitalsTable:
+    Type: AWS::DynamoDB::Table
+    Properties:
+      TableName: !Ref VitalsTableName
+      BillingMode: PAY_PER_REQUEST  # On-demand — perfect for variable IoT traffic
+      AttributeDefinitions:
+        - AttributeName: userId
+          AttributeType: S
+        - AttributeName: timestamp
+          AttributeType: N
+      KeySchema:
+        - AttributeName: userId
+          KeyType: HASH      # Partition key — one partition per patient
+        - AttributeName: timestamp
+          KeyType: RANGE     # Sort key — readings sorted by time
+      TimeToLiveSpecification:
+        AttributeName: expireAt
+        Enabled: true
+      Tags:
+        - Key: Project
+          Value: Medipot
+        - Key: Environment
+          Value: Production
+
+  # ─────────────────────────────────────────────────
+  # IAM Role for Lambda
+  # ─────────────────────────────────────────────────
+  LambdaExecutionRole:
+    Type: AWS::IAM::Role
+    Properties:
+      RoleName: medipot-lambda-vitals-role
+      AssumeRolePolicyDocument:
+        Version: '2012-10-17'
+        Statement:
+          - Effect: Allow
+            Principal:
+              Service: lambda.amazonaws.com
+            Action: sts:AssumeRole
+      ManagedPolicyArns:
+        - arn:aws:iam::aws:policy/service-role/AWSLambdaBasicExecutionRole
+      Policies:
+        - PolicyName: DynamoDBWriteAccess
+          PolicyDocument:
+            Version: '2012-10-17'
+            Statement:
+              - Effect: Allow
+                Action:
+                  - dynamodb:PutItem
+                  - dynamodb:UpdateItem
+                  - dynamodb:BatchWriteItem
+                Resource: !GetAtt VitalsTable.Arn
+
+  # ─────────────────────────────────────────────────
+  # Lambda Function — Processes IoT vitals
+  # ─────────────────────────────────────────────────
+  VitalsProcessor:
+    Type: AWS::Lambda::Function
+    Properties:
+      FunctionName: medipot-vitals-processor
+      Runtime: nodejs20.x
+      Handler: index.handler
+      Timeout: 30
+      MemorySize: 128
+      Role: !GetAtt LambdaExecutionRole.Arn
+      Environment:
+        Variables:
+          DYNAMODB_TABLE: !Ref VitalsTableName
+          BACKEND_WEBHOOK_URL: !Ref BackendWebhookUrl
+          WEBHOOK_API_KEY: !Ref WebhookApiKey
+          VITALS_TTL_DAYS: !Ref VitalsTTLDays
+      Code:
+        ZipFile: |
+          // Placeholder — deploy actual code with `aws lambda update-function-code`
+          export const handler = async (event) => {
+            console.log('Placeholder — deploy lambda/index.mjs');
+            return { statusCode: 200 };
+          };
+      Tags:
+        - Key: Project
+          Value: Medipot
+
+  # ─────────────────────────────────────────────────
+  # Lambda Permission — Allow IoT Core to invoke
+  # ─────────────────────────────────────────────────
+  LambdaIoTPermission:
+    Type: AWS::Lambda::Permission
+    Properties:
+      FunctionName: !GetAtt VitalsProcessor.Arn
+      Action: lambda:InvokeFunction
+      Principal: iot.amazonaws.com
+
+Outputs:
+  VitalsTableName:
+    Description: DynamoDB table name for vitals
+    Value: !Ref VitalsTable
+
+  VitalsTableArn:
+    Description: DynamoDB table ARN
+    Value: !GetAtt VitalsTable.Arn
+
+  LambdaArn:
+    Description: Lambda function ARN (use in IoT Rule)
+    Value: !GetAtt VitalsProcessor.Arn
+
+  LambdaName:
+    Description: Lambda function name
+    Value: !Ref VitalsProcessor

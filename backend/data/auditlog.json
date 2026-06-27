@@ -1,0 +1,90 @@
+[
+  {
+    "userId": "kc59f5bgeljounj6yj5dme",
+    "action": "REGISTER",
+    "resource": "/api/auth/register",
+    "details": null,
+    "ip": "127.0.0.1",
+    "userAgent": "node",
+    "_id": "5i3lo3aq5hagmrfzbx74f",
+    "createdAt": "2026-06-18T08:16:07.739Z",
+    "updatedAt": "2026-06-18T08:16:07.739Z"
+  },
+  {
+    "userId": "kc59f5bgeljounj6yj5dme",
+    "action": "LOGIN",
+    "resource": "/api/auth/login",
+    "details": null,
+    "ip": "127.0.0.1",
+    "userAgent": "node",
+    "_id": "rnngn03lyqhw1pzmrp3hg",
+    "createdAt": "2026-06-18T08:16:07.841Z",
+    "updatedAt": "2026-06-18T08:16:07.841Z"
+  },
+  {
+    "userId": "kc59f5bgeljounj6yj5dme",
+    "action": "LOGIN",
+    "resource": "/api/auth/login",
+    "details": null,
+    "ip": "127.0.0.1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+    "_id": "32l262ykolvs9hhfbbwa6p",
+    "createdAt": "2026-06-18T08:17:25.217Z",
+    "updatedAt": "2026-06-18T08:17:25.217Z"
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "action": "REGISTER",
+    "resource": "/api/auth/register",
+    "details": null,
+    "ip": "127.0.0.1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+    "_id": "ima6icvg4jbisjws17eosq",
+    "createdAt": "2026-06-18T08:57:46.867Z",
+    "updatedAt": "2026-06-18T08:57:46.867Z"
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "action": "TOKEN_REFRESH",
+    "resource": "/api/auth/refresh",
+    "details": null,
+    "ip": "127.0.0.1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+    "_id": "2mtdfmdutsc7pfxbzpqkk",
+    "createdAt": "2026-06-18T09:13:14.293Z",
+    "updatedAt": "2026-06-18T09:13:14.293Z"
+  },
+  {
+    "userId": "e6spbqhnkwfitmeq6q6cj",
+    "action": "REGISTER",
+    "resource": "/api/auth/register",
+    "details": null,
+    "ip": "127.0.0.1",
+    "userAgent": "node",
+    "_id": "x0f0jveck8ddyd3q99cujv",
+    "createdAt": "2026-06-18T09:14:00.451Z",
+    "updatedAt": "2026-06-18T09:14:00.451Z"
+  },
+  {
+    "userId": "nbv1igdfec3t71u91nka3",
+    "action": "REGISTER",
+    "resource": "/api/auth/register",
+    "details": null,
+    "ip": "127.0.0.1",
+    "userAgent": "node",
+    "_id": "3utc8lzfp3mdd1un2vf86l",
+    "createdAt": "2026-06-18T09:19:51.618Z",
+    "updatedAt": "2026-06-18T09:19:51.618Z"
+  },
+  {
+    "userId": "2bby540hc6f0hsdwwpsq65j",
+    "action": "TOKEN_REFRESH",
+    "resource": "/api/auth/refresh",
+    "details": null,
+    "ip": "127.0.0.1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+    "_id": "dhan04ctxasifet42tvjzq",
+    "createdAt": "2026-06-18T09:28:42.656Z",
+    "updatedAt": "2026-06-18T09:28:42.656Z"
+  }
+]

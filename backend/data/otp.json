@@ -1,0 +1,12 @@
+[
+  {
+    "userId": "nbv1igdfec3t71u91nka3",
+    "otpCode": "$2b$10$zw2.SkxDdAr.J0jibDsua.h6NxnVzIPZMRceSHCCwuu7aR87rKHQa",
+    "purpose": "verification",
+    "expiresAt": "2026-06-18T09:29:51.680Z",
+    "attempts": 1,
+    "_id": "kj13ffhiucpx28p8mmog2r",
+    "createdAt": "2026-06-18T09:19:51.680Z",
+    "updatedAt": "2026-06-18T09:21:24.194Z"
+  }
+]

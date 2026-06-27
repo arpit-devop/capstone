@@ -1,0 +1,56 @@
+[
+  {
+    "name": "Test User",
+    "email": "test3@example.com",
+    "password": "$2b$10$KN0SwaZkGW64NVCBIQnDy.gwdXR9mGec8RkmiWYVCKuei7XXZybxu",
+    "role": "patient",
+    "condition": null,
+    "_id": "kc59f5bgeljounj6yj5dme",
+    "createdAt": "2026-06-18T08:16:07.731Z",
+    "updatedAt": "2026-06-18T08:16:07.732Z"
+  },
+  {
+    "name": "t",
+    "email": "t",
+    "password": "p",
+    "role": "patient",
+    "_id": "hh8rd0oqmvkmd43vdim8",
+    "createdAt": "2026-06-18T08:21:23.316Z",
+    "updatedAt": "2026-06-18T08:21:23.317Z"
+  },
+  {
+    "name": "katiyar",
+    "email": "katiyar@gmail.com",
+    "password": "$2b$10$3LpjVjEuONnM.7X90jXMau0Z./95opfWQgm81NKzA5ConzrXC4dWm",
+    "role": "patient",
+    "condition": null,
+    "_id": "2bby540hc6f0hsdwwpsq65j",
+    "createdAt": "2026-06-18T08:57:46.856Z",
+    "updatedAt": "2026-06-18T08:58:14.230Z",
+    "onboardingComplete": true
+  },
+  {
+    "name": "Test OTP User",
+    "email": "arpitalwar40@gmail.com",
+    "password": "$2b$10$XMqkOcwpBNcJZFCaLlDskutm0XfZiFdGrbA05oAiowdaukgvwnBQO",
+    "role": "patient",
+    "condition": null,
+    "isVerified": false,
+    "_id": "e6spbqhnkwfitmeq6q6cj",
+    "createdAt": "2026-06-18T09:14:00.450Z",
+    "updatedAt": "2026-06-18T09:21:42.707Z",
+    "loginAttempts": 0,
+    "lockedUntil": "2026-06-18T09:36:42.706Z"
+  },
+  {
+    "name": "E2E Test",
+    "email": "e2etest1781774391509@gmail.com",
+    "password": "$2b$10$OUR0u0ptcq9cENMJo.GBkeuuc6cCTKLobOSQxUK9nmB/0IxpR.fx6",
+    "role": "patient",
+    "condition": null,
+    "isVerified": false,
+    "_id": "nbv1igdfec3t71u91nka3",
+    "createdAt": "2026-06-18T09:19:51.618Z",
+    "updatedAt": "2026-06-18T09:19:51.618Z"
+  }
+]
