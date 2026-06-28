@@ -130,26 +130,47 @@ export const register = async (req, res) => {
     const salt = await bcrypt.genSalt(10);
     const hashedPassword = await bcrypt.hash(password, salt);
 
-    // Create user (unverified)
+    // Create user (auto-verified — no OTP/email required)
     const user = await User.create({
       name,
       email,
       password: hashedPassword,
       role,
       condition: condition || null,
-      isVerified: false,
+      isVerified: true,
     });
 
     if (user) {
       logAudit({ userId: user._id, action: 'REGISTER', resource: '/api/auth/register', req });
 
-      // Generate and send verification OTP
-      await createAndSendOtp(user, 'verification');
+      // Seed initial vitals so charts are populated
+      seedVitalsForNewUser(user._id).catch(err =>
+        console.error('Failed to seed vitals:', err.message)
+      );
+
+      // Issue tokens directly — no email verification needed
+      const accessToken = generateAccessToken(user._id);
+      const refreshToken = await generateRefreshTokenForUser(user._id);
+
+      // Send welcome email asynchronously (best-effort, won't block registration)
+      sendWelcomeEmail({
+        to: user.email,
+        name: user.name,
+        role: user.role,
+      }).catch(err => console.error('Failed to send welcome email:', err.message));
 
       res.status(201).json({
-        message: 'Account created. Verification OTP sent to your email.',
+        message: 'Account created successfully.',
         userId: user._id,
-        email: user.email,
+        user: {
+          id: user._id,
+          name: user.name,
+          email: user.email,
+          role: user.role,
+          onboardingComplete: user.onboardingComplete || false,
+        },
+        token: accessToken,
+        refreshToken,
       });
     } else {
       res.status(400).json({ error: 'Invalid user data' });
@@ -332,14 +353,7 @@ export const login = async (req, res) => {
       });
     }
 
-    // Check email verification
-    if (!user.isVerified) {
-      return res.status(403).json({
-        error: 'Please verify your email before logging in.',
-        needsVerification: true,
-        userId: user._id,
-      });
-    }
+    // Skip email verification check — users are auto-verified on registration
 
     // Reset login attempts on successful login
     if (user.loginAttempts > 0 || user.lockedUntil) {
