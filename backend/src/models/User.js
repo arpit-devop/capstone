@@ -46,6 +46,7 @@ const userSchema = new mongoose.Schema(
       name: { type: String },
       phone: { type: String },
       relationship: { type: String },
+      email: { type: String, default: null },
     }],
     notificationPreferences: {
       emailAlerts: { type: Boolean, default: true },
