@@ -177,50 +177,52 @@ export async function sendSOSEmail({ to, patientName, location }) {
   }
 }
 
-// Send daily report email
-export async function sendDailyReportEmail({ to, patientName, stats }) {
+// Send health report email — used for both quick digests and the personal
+// 2-week report; `periodLabel`/`periodRange` describe the window covered.
+export async function sendDailyReportEmail({ to, patientName, stats, periodLabel = "Today", periodRange }) {
+  const noData = !stats?.readingCount;
+
   const html = baseTemplate(`
     <div style="text-align: center; margin-bottom: 20px;">
-      <span class="badge badge-info">Daily Health Report</span>
+      <span class="badge badge-info">Personal Health Report</span>
     </div>
-    <h2 style="text-align: center;">Daily Summary for ${patientName || "Patient"}</h2>
-    <p style="text-align: center;">Here's a summary of today's health data.</p>
+    <h2 style="text-align: center;">${periodLabel} Summary for ${patientName || "Patient"}</h2>
+    <p style="text-align: center;">
+      ${noData
+        ? "No vitals were recorded during this period."
+        : `Based on ${stats.readingCount} reading${stats.readingCount === 1 ? "" : "s"} from your Medipot device.`}
+      ${periodRange ? `<br><span style="font-size: 12px; color: #94a3b8;">${periodRange}</span>` : ""}
+    </p>
     <div style="margin: 20px 0;">
       <div class="metric">
         <div style="flex: 1;">
-          <div class="metric-label">Average Heart Rate</div>
-          <div class="metric-value" style="font-size: 22px;">${stats?.avgHeartRate || "72"} <span class="metric-unit">BPM</span></div>
+          <div class="metric-label">Average Heart Rate${stats?.minHeartRate != null ? ` (range ${stats.minHeartRate}–${stats.maxHeartRate})` : ""}</div>
+          <div class="metric-value" style="font-size: 22px;">${stats?.avgHeartRate ?? "—"} <span class="metric-unit">BPM</span></div>
         </div>
       </div>
       <div class="metric">
         <div style="flex: 1;">
-          <div class="metric-label">Average Temperature</div>
-          <div class="metric-value" style="font-size: 22px;">${stats?.avgTemperature || "98.4"} <span class="metric-unit">°F</span></div>
+          <div class="metric-label">Average Temperature${stats?.minTemperature != null ? ` (range ${stats.minTemperature}–${stats.maxTemperature})` : ""}</div>
+          <div class="metric-value" style="font-size: 22px;">${stats?.avgTemperature ?? "—"} <span class="metric-unit">°F</span></div>
         </div>
       </div>
       <div class="metric">
         <div style="flex: 1;">
-          <div class="metric-label">Total Alerts</div>
-          <div class="metric-value" style="font-size: 22px;">${stats?.alertCount || "0"}</div>
-        </div>
-      </div>
-      <div class="metric">
-        <div style="flex: 1;">
-          <div class="metric-label">Monitoring Duration</div>
-          <div class="metric-value" style="font-size: 22px;">${stats?.monitoringTime || "24h"}</div>
+          <div class="metric-label">Total Alerts${stats?.criticalAlerts != null ? ` (${stats.criticalAlerts} critical, ${stats.warningAlerts} warning)` : ""}</div>
+          <div class="metric-value" style="font-size: 22px;">${stats?.alertCount ?? "0"}</div>
         </div>
       </div>
     </div>
     <div style="text-align: center; margin-top: 24px;">
-      <a href="#" class="btn">View Full Report</a>
+      <a href="#" class="btn">Open Medipot</a>
     </div>
-  `, "Medipot - Daily Report");
+  `, `Medipot - ${periodLabel} Report`);
 
   try {
     const info = await getTransporter().sendMail({
       from: `"Medipot Reports" <${process.env.SMTP_USER || "reports@medipot.health"}>`,
       to,
-      subject: `📊 Daily Health Report — ${new Date().toLocaleDateString()}`,
+      subject: `📊 ${periodLabel} Health Report — ${new Date().toLocaleDateString()}`,
       html,
     });
     console.log(`📊 Report email sent to ${to}: ${info.messageId}`);
